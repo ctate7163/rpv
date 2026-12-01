@@ -804,7 +804,8 @@ async function showRover(rs, opt = {}) {
     for (const [file, isMain] of [[rs, true]].concat(second ? [[opt.rover, false]] : [])) {
       const got = await loadSurface(file, { normals: !!opt.normals, distance: !!opt.distance, over: !isMain && over,
                                             skipRover: isMain && !!second && !over,
-                                            skipHorizon: isMain && !!rs.noHorizon, skin: isMain ? opt.skin : null, shellSkin: isMain ? opt.shellSkin : undefined });
+                                            skipHorizon: isMain && !!rs.noHorizon, skin: isMain ? opt.skin : null, shellSkin: isMain ? opt.shellSkin : undefined,
+                                            normalSkin: isMain ? opt.normalSkin : null });   // 1.1.0
       if (got.fade) fadeU = got.fade;
       made.push(...got.made);
       if (id !== roverId) break;
@@ -818,6 +819,7 @@ async function showRover(rs, opt = {}) {
     wholeScene = !!rs.whole && made.some(m => m.userData.kind === 'horizon');     // the fifth mode: no panorama behind
     surfState = { file: rs.file, noHorizon: !!rs.noHorizon, drive: !!(rs.drive && rs.whole), shader: opt.normals ? 'n' : opt.distance ? 'd' : 'c', skin: opt.skin || null };
     if (wholeScene) for (const k in spheres) spheres[k].visible = false;   // the fifth mode: its shell holds the whole view
+    else if (rs.whole) loadBackdrop();                           // 1.1.0: a full 3D file without its shell - the panorama behind it
   } catch (e) {
     console.warn('rover surface', e);
     if (id === roverId) { for (const m of made) { m.geometry.dispose(); for (const o of m.userData.textures) o.dispose(); m.material.dispose(); } dropRover(); }
@@ -845,10 +847,30 @@ async function loadSurface(rs, opt) {                            // -> {made: [m
         g.setIndex(new THREE.BufferAttribute(arr(prim.indices, Uint32Array, 1), 1));
         const terrain = kind === 'terrain', horizon = kind === 'horizon', fade = new THREE.Vector2(0, 0);
         if (terrain && rs.fade_m) { fade.set(rs.fade_m[0], rs.fade_m[1]); fadeU = fade; }
-        const mat = new THREE.ShaderMaterial({ vertexShader: opt.distance ? DIST_VERT : NORMAL_VERT, fragmentShader: opt.distance ? DIST_FRAG : NORMAL_FRAG, side: THREE.DoubleSide,
-          uniforms: { fade: { value: fade } }, transparent: terrain && !!rs.fade_m, depthTest: !horizon, depthWrite: !horizon });
+        // 1.1.0 (Christian, 30 Nov 2026: "The full-3d model should have a normal map of the actual mesh. this can extend
+        // into the sky"): where the station has its baked normal map (rpp.ibr.normal_bake: the measured surface's
+        // normals in the texture's layout, the sky dome's beyond), the terrain wears it as a picture - its values as they
+        // are (no color space), no gain - in place of the simplified triangles' flat normals and the black beyond 100 m
+        let mat, texs = [];
+        if (opt.normalSkin && !opt.distance && (terrain || horizon) && prim.attributes.TEXCOORD_0 !== undefined) {
+          g.setAttribute('uv', new THREE.BufferAttribute(arr(prim.attributes.TEXCOORD_0, Float32Array, 2), 2));
+          let nt = shared.get('normal:' + opt.normalSkin);
+          if (!nt) {
+            nt = new THREE.Texture(await createImageBitmap(await fetchBlob(opt.normalSkin), { colorSpaceConversion: 'none' }));
+            nt.flipY = false; nt.wrapS = THREE.RepeatWrapping; nt.colorSpace = THREE.NoColorSpace; nt.generateMipmaps = true;
+            nt.minFilter = THREE.LinearMipmapLinearFilter; nt.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+            nt.needsUpdate = true; shared.set('normal:' + opt.normalSkin, nt);
+          }
+          texs = [nt];
+          mat = new THREE.ShaderMaterial({ vertexShader: MESH_VERT, fragmentShader: MESH_FRAG, side: THREE.DoubleSide,
+            uniforms: { map: { value: nt }, fade: { value: fade }, gain: { value: new THREE.Vector3(1, 1, 1) } },
+            transparent: terrain && !!rs.fade_m, depthTest: !horizon, depthWrite: !horizon });
+        } else {
+          mat = new THREE.ShaderMaterial({ vertexShader: opt.distance ? DIST_VERT : NORMAL_VERT, fragmentShader: opt.distance ? DIST_FRAG : NORMAL_FRAG, side: THREE.DoubleSide,
+            uniforms: { fade: { value: fade } }, transparent: terrain && !!rs.fade_m, depthTest: !horizon, depthWrite: !horizon });
+        }
         const m = new THREE.Mesh(g, mat);
-        m.userData.textures = []; m.userData.kind = kind;
+        m.userData.textures = texs; m.userData.kind = kind;
         m.renderOrder = horizon ? 0.5 : 1; m.frustumCulled = false;
         m.visible = roverOn || kind !== 'rover';
         made.push(m);
@@ -1004,7 +1026,7 @@ const VIEWER_NAME = 'Rover Photogrammetry Viewer (RPV)';
 // 0.99.36 (Christian, 19 Nov 2026: "please put the rpp-rpv viewer version number on the lower left above the site name,
 // images size, and version on which the site was rendered"): the page's own version (the RPP release that wrote it;
 // tests/test_station_mesh.py keeps it equal to rpp.__version__), above the station's line
-const RPV_VERSION = '1.0.9';
+const RPV_VERSION = '1.1.0.dev0';
 // 1.0.6, 22 Nov: the page's own date, shown beside the version - a viewer fix between versions changes only this, so
 // a phone or headset shows whether it has the newest page (a tab left open keeps the page it loaded)
 const RPV_PAGE = '30 Nov 12:30';
@@ -1031,6 +1053,10 @@ let ctlPhone = null, ctlHeadsetOut = null;  // 1.0.1: a phone's, and a headset's
 // Those should also become visible in info mode when I or X or pushed"): 10.5 m wide at 40 m (14 before), 24 deg up
 // (32), white in a solid orange outline, 0.12 em between the letters; their own group, shown in the welcome view and
 // while the info page is up (any station)
+// 1.1.0 (Christian, 30 Nov 2026: "move the rpv sky directions North ... down so that they are a little above the
+// horizon"): centered 4 deg up (24 before) - the words are 3.4 m tall at 40 m (+-2.4 deg), so their foot is about 1.6 deg
+// above the horizon; drawn without the depth test, so a hill in front does not hide them
+const SKY_WORDS_EL_DEG = 4;
 const skyWords = new THREE.Group();
 skyWords.visible = false;
 world.add(skyWords);
@@ -1041,7 +1067,7 @@ function updateSkyWords() {
     skyWordsBuilt = true;
     for (const [name, az] of [['NORTH', 0], ['EAST', 90], ['SOUTH', 180], ['WEST', 270]]) {
       const m = place(textPanel([{ text: name, px: 300, weight: 800, outline: MAP_ORANGE, outlineWidth: 0.14, spacing: 0.12 }],
-                                { width: 1400 }), az, 24, 40, 10.5);
+                                { width: 1400 }), az, SKY_WORDS_EL_DEG, 40, 10.5);
       if (name === 'WEST') westWord = m;
       skyWords.add(m);
     }
@@ -1494,6 +1520,112 @@ function afterSwitch(p, vr) {
   shownStation = p;
   if (discsAll) showDiscs(p); else clearDiscs();
 }
+// 1.1.0 (Christian, 30 Nov 2026: "For the RPV viewer, I'd like a way of tracking how many people visit the website and
+// how long they stay active and what sites they look for how long"): visitor counts without cookies or personal data.
+// Off unless the site holds analytics.json (written by rpp.ibr.web from RPP_ANALYTICS / --analytics):
+//   {"provider": "umami", "website_id": "...", "script": "https://cloud.umami.is/script.js"}   (Umami Cloud, free Hobby)
+//   {"provider": "goatcounter", "endpoint": "https://CODE.goatcounter.com/count"}             (GoatCounter, free)
+// and never when the browser asks not to be tracked (Do Not Track, Global Privacy Control).  What is sent:
+//   the page view (the provider's script), "station" when a station opens {station, sol, mode, device, vr},
+//   "station-time" when it is left or the page is hidden {station, seconds active, mode, device, vr}.
+// Active time counts only while the page is visible and the viewer was used in the last ACTIVE_IDLE_S seconds (any
+// key, pointer, touch, or a VR session) - a tab left open overnight is not ten hours on one station.  No timers send
+// anything: the time goes with the next station change or when the page is hidden (sendBeacon / keepalive), so the
+// Hobby plan's 100k events a month covers about 2,000 visits of 10 stations each.
+const analytics = (() => {
+  const ACTIVE_IDLE_S = 60, MIN_SECONDS = 2;
+  let cfg = null, on = false, station = null, since = 0, acc = 0, lastInput = performance.now(), visible = !document.hidden;
+  const dnt = navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+  const device = () => (document.body && document.body.dataset.device) || 'pc';
+  const inVR = () => !!(renderer && renderer.xr && renderer.xr.isPresenting);
+  const active = () => visible && (inVR() || performance.now() - lastInput < ACTIVE_IDLE_S * 1000);
+  function tick() {                                  // the active seconds since the last tick go to the open station
+    const now = performance.now();
+    if (station && since && active()) acc += Math.min(now - since, ACTIVE_IDLE_S * 1000) / 1000;
+    since = now;
+  }
+  function send(name, data) {
+    if (!on) return;
+    try {
+      if (cfg.provider === 'umami' && window.umami) window.umami.track(name, data);
+      else if (cfg.provider === 'goatcounter' && window.goatcounter && window.goatcounter.count) {
+        // GoatCounter's events carry a name only: the station and a bucket of the time go into it
+        const s = data.seconds;
+        const bucket = s == null ? '' : '/' + (s < 10 ? '0-10s' : s < 30 ? '10-30s' : s < 60 ? '30-60s' : s < 180 ? '1-3min' : s < 600 ? '3-10min' : '10min+');
+        window.goatcounter.count({ path: `${name}/${data.station}${bucket}`, title: data.mode || '', event: true });
+      }
+    } catch (e) { /* analytics never get in the way */ }
+  }
+  function flush() {
+    tick();
+    if (station && acc >= MIN_SECONDS) send('station-time', Object.assign({}, station, { seconds: Math.round(acc), device: device(), vr: inVR() }));
+    acc = 0;
+  }
+  function load(c) {
+    cfg = c; if (!cfg || dnt) return;
+    const s = document.createElement('script');
+    s.async = true; s.defer = true;
+    if (cfg.provider === 'umami' && cfg.website_id) {
+      s.src = cfg.script || 'https://cloud.umami.is/script.js'; s.dataset.websiteId = cfg.website_id;
+      s.dataset.doNotTrack = 'true'; s.dataset.excludeHash = 'true';     // the hash (station, view) is sent as events instead
+    } else if (cfg.provider === 'goatcounter' && cfg.endpoint) {
+      s.src = cfg.script || 'https://gc.zgo.at/count.js'; s.dataset.goatcounter = cfg.endpoint;
+      s.dataset.goatcounterSettings = JSON.stringify({ no_events: true });
+    } else return;
+    s.onload = () => { on = true; if (station) send('station', Object.assign({}, station, { device: device(), vr: inVR() })); };
+    document.head.appendChild(s);
+  }
+  for (const ev of ['keydown', 'pointerdown', 'pointermove', 'wheel', 'touchstart'])
+    window.addEventListener(ev, () => { tick(); lastInput = performance.now(); }, { passive: true });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { flush(); visible = false; } else { visible = true; since = performance.now(); lastInput = since; } });
+  window.addEventListener('pagehide', flush);
+  renderer.xr.addEventListener('sessionstart', () => { tick(); lastInput = performance.now(); });
+  renderer.xr.addEventListener('sessionend', () => { tick(); lastInput = performance.now(); });
+  return {
+    load,
+    open(p, modeName) {                              // a station (or another mode of it) is shown
+      const key = p ? (p.welcome ? 'welcome' : (p.id || p.title || '?')) : null;
+      const next = key ? { station: key, sol: p.sol || null, mode: modeName || '' } : null;
+      if (station && next && station.station === next.station && station.mode === next.mode) return;
+      flush();
+      station = next; since = performance.now();
+      if (station) send('station', Object.assign({}, station, { device: device(), vr: inVR() }));
+    },
+  };
+})();
+// 1.1.0 (Christian, 30 Nov 2026, on Sol 1965 in Full 3D: "Marble mount looks like this with a black outer" ... "fix
+// both"): since 1.0.9 the full 3D file holds the terrain (20 m, fading out from 18 m) and the rover, without the shell
+// that carried the far land and the sky (shell.SHELL_IN_MODEL = False), and nothing was drawn behind it: black, with
+// the disc's edge as a round false horizon.  Now, when the loaded 3D file has no horizon part, the station's stereo
+// panorama - the terrain-only variant, in the view (color skin) chosen - is drawn behind it on the eye spheres, at
+// infinity and per eye as in the Stereo mode: the real sky and far hills, the terrain fading into them.  A file with
+// its shell (older stations) keeps the shell as the whole view.
+let backdropId = 0, backdropUrl = null;
+function backdropFile(p, view) {
+  const vs = variants(p);
+  const bv = vs.find(q => q.key === 'masked') || vs.find(q => MODE_OF[q.key] === 'stereo');
+  if (!bv) return null;
+  return bv.views[fileView(view)] || bv.views[view] || bv.views.standard || null;
+}
+async function loadBackdrop() {
+  const p = panos[cur.s];
+  if (!p) return;
+  const f = backdropFile(p, names[cur.w]);
+  if (!f) return;
+  const url = new URL(f, base).href;
+  for (const k in spheres) spheres[k].visible = true;
+  if (url === backdropUrl && texture) return;
+  const id = ++backdropId;
+  try {
+    const bmp = await decodePano(url);
+    if (id !== backdropId) { bmp.close(); return; }
+    const t = panoTexture(bmp);
+    if (texture) { texture.dispose(); if (texture.image && texture.image.close) texture.image.close(); }
+    texture = t; backdropUrl = url;
+    material.map = t; material.needsUpdate = true;
+    setGain(p, names[cur.w]);
+  } catch (e) { console.warn('backdrop', e); }
+}
 async function show() {
   const p = panos[cur.s];
   if (!p) return;
@@ -1501,6 +1633,7 @@ async function show() {
   const names = views(p, cur.v);
   cur.w = Math.min(cur.w, Math.max(names.length - 1, 0));
   mode = MODE_OF[(variants(p)[cur.v] || {}).key] || 'stereo';    // 0.99.40
+  analytics.open(p, mode);                                        // 1.1.0
   fill();
   updateNav();
   const vr = variants(p)[cur.v], file = vr && (vr.views[fileView(names[cur.w])] || vr.views[names[cur.w]]);
@@ -1527,7 +1660,7 @@ async function show() {
       if (hop) { await veilTo(1); if (id !== loadId) { bmp.close(); return; } }   // 1.0.7: the picture changes behind the veil
       const t = panoTexture(bmp);
       if (texture) { texture.dispose(); if (texture.image && texture.image.close) texture.image.close(); }
-      texture = t;
+      texture = t; backdropUrl = null; ++backdropId;               // 1.1.0: no backdrop load may land over it
       material.map = t; material.needsUpdate = true;
       setGain(p, names[cur.w]);
       size = `${bmp.width} x ${bmp.height}`;
@@ -1538,6 +1671,9 @@ async function show() {
     // 0.99.38: in the normal-map view a 3D mode draws its surfaces with their own normals; the station mesh's rover is
     // the third mode's projected rover surface where the station has one
     const nmView = /^normal/.test(names[cur.w] || '');
+    // 1.1.0: the baked normal map of the full 3D model (station_mesh.skins.normal), when the station has one
+    const nmSkinFile = nmView && vr.station_mesh && vr.station_mesh.skins && vr.station_mesh.skins.normal;
+    const nmSkinUrl = nmSkinFile ? new URL(nmSkinFile, base).href : null;
     // 1.0.6, 22 Nov (Christian, two views of the black sphere: "There is gray on each side, meaning that the ncams
     // projected on the sphere is from one point and does not include the paralax from a stereo pair. What I asked for
     // earlier was that every surface seen by the navcams is textured by them"): the 3D file's own rover is textured
@@ -1561,11 +1697,12 @@ async function show() {
     const shellUrl = sm && sm.shell ? (shellFile ? new URL(shellFile, base).href : null) : undefined;   // 1.0.7: the shell's own skin
     if (hop && whole) { await veilTo(1); if (id !== loadId) return; }   // 1.0.7: the surfaces change behind the veil
     const surf = sm && color(names[cur.w]) && canSwap(sm, skinUrl) ? swapSkin(skinUrl, shellUrl)       // 0.99.41: the picture alone
-      : sm && (color(names[cur.w]) || nmView || dView) ? showRover(sm, { normals: nmView, distance: dView,
+      : sm && (color(names[cur.w]) || nmView || dView) ? showRover(sm, { normals: nmView, distance: dView, normalSkin: nmSkinUrl,
         skin: skinUrl, shellSkin: shellUrl, rover: navcamRover(p, vr) || vr.rover_surface || scape && scape.rover_surface, roverOver: ownRover(sm) })
       : showRover(color(names[cur.w]) || (nmView && vr.rover_surface) ? (vr.rover_surface && navcamRover(p, vr) || vr.rover_surface) : null, { normals: nmView });   // 1.0.6: a Mastcam-Z stereo view's rover from its Navcam station
     if (whole) {                                                 // 0.99.40: the 3D file is the picture: "loading" until it is in
       await surf; if (id !== loadId) return;
+      if (surfState && !wholeScene) loadBackdrop();               // 1.1.0: the panorama behind a file without its shell, in this view
       const put = await markReady; if (id !== loadId) return;
       put(); afterSwitch(p, vr);                                   // 1.0.6: the mark and discs with the surfaces, one frame
     } else if (hop) { try { await surf; } catch (e) { /* the rover's surface: shown without it */ } if (id !== loadId) return; }
@@ -2132,6 +2269,8 @@ diagnostics();
     if (j.title && !/stereo panoramas|panorama viewer|photogrammetry viewer/i.test(j.title)) { $('title').textContent = j.title; document.title = j.title; }
   } catch (e) { msg(`no image list at ${index.href} (${e.message || e})`); return; }
   if (!panos.length) { msg('the image list is empty'); return; }
+  fetch(new URL('analytics.json', location.href).href, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null)   // 1.1.0
+    .then(c => analytics.load(c)).catch(() => {});
   fromHash(true);
   if (!decodeURIComponent(location.hash.slice(1)).split('/')[0] && (panos[cur.s] || {}).welcome) pick(panos[cur.s], want, HOME_VIEW);
   look();
