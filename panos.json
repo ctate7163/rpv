@@ -11572,16 +11572,16 @@
      "key": "masked",
      "label": "terrain only",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11595,19 +11595,19 @@
      "key": "rover",
      "label": "terrain with rover (projected)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_range_log_360_3DTD.jpg"
      },
      "center": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_360_center.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_360_center.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11622,16 +11622,16 @@
      "key": "rover3d",
      "label": "terrain with rover (3D model)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11641,26 +11641,34 @@
       "rover_forward_azimuth_deg": 285.69
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
       "triangles": 300837,
       "experimental": true,
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      }
     },
     {
      "key": "terrain3d",
      "label": "3D terrain and rover",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11670,37 +11678,55 @@
       "rover_forward_azimuth_deg": 285.69
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh.glb",
       "triangles": 861497,
       "move_limit_m": 1.0,
       "fade_m": [
-       18.0,
-       20.0
+       36.0,
+       40.0
       ],
       "experimental": true,
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_img1_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_img0_uastc.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_img1_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
       "triangles": 300837,
       "experimental": true,
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      }
     },
     {
      "key": "scape3d",
      "label": "3D terrain to the horizon and rover",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11710,8 +11736,8 @@
       "rover_forward_azimuth_deg": 285.69
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape.glb",
-      "triangles": 1002275,
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape.glb",
+      "triangles": 983333,
       "move_limit_m": 1.0,
       "fade_m": [
        18.0,
@@ -11725,34 +11751,52 @@
        "rover"
       ],
       "skins": {
-       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_enhlocal.jpg",
-       "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_enhtone.jpg",
-       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_raw.jpg",
-       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_dcs.jpg"
+       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_enhlocal.jpg",
+       "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_enhtone.jpg",
+       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_raw.jpg",
+       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_dcs.jpg"
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img1_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img0_uastc.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img1_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
       "triangles": 300837,
       "experimental": true,
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      }
     },
     {
      "key": "drive3d",
      "label": "Drive the rover (simulation)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
-      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhlocal_360_3DTD.jpg",
+      "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_enhtone_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_nadir_mark.png",
       "depth_m": 1.9534,
       "radius_m": 0.4478,
       "mark_radius_m": 0.3444,
@@ -11762,8 +11806,8 @@
       "rover_forward_azimuth_deg": 285.69
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape.glb",
-      "triangles": 1002275,
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape.glb",
+      "triangles": 983333,
       "move_limit_m": 1.0,
       "fade_m": [
        18.0,
@@ -11777,12 +11821,22 @@
        "rover"
       ],
       "skins": {
-       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_enhlocal.jpg",
-       "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_enhtone.jpg",
-       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_raw.jpg",
-       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_scape_disc_dcs.jpg"
+       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_enhlocal.jpg",
+       "enhanced tone": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_enhtone.jpg",
+       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_raw.jpg",
+       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_disc_dcs.jpg"
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg",
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img1_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img0_uastc.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_scape_img1_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg",
       "drive": {
        "track_m": 2.3,
        "wheels_fwd_m": [
@@ -11799,17 +11853,25 @@
       }
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface.glb",
       "triangles": 300837,
       "experimental": true,
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
+      "ktx2": {
+       "etc1s": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_etc1s.ktx2"
+       },
+       "uastc": {
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_rover_rover_surface_img0_uastc.ktx2"
+       }
+      },
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/e9e48debe96d390fe681b107ceb3bb4e534bbcb5/Sol0816/viewer/Sol0816_station_mesh_rover.jpg"
      }
     }
    ],
-   "mppp": "1.0.8",
-   "rpp": "1.0.8",
+   "mppp": "1.1.0.dev0",
+   "rpp": "1.1.0.dev0",
    "author": "Christian Tate",
-   "published": "2026-11-28",
+   "published": "2026-12-02",
    "site_name": "Belva Crater",
    "sols": [
     816
@@ -11820,7 +11882,7 @@
     3762.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "f41a3ea9b3baac2d2e28ab6d375e5490c791f5c3"
+   "hf_commit": "e9e48debe96d390fe681b107ceb3bb4e534bbcb5"
   },
   {
    "id": "Sol0817_Z34",
