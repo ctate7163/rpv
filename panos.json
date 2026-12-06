@@ -699,10 +699,10 @@
       "rover_forward_azimuth_deg": 131.06
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/a81dbe2e22d8bbff4e82694f3132905798fb1455/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0052.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/5cdfe89e4ea42d3547430e8545561bda88324e20/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0009.glb",
       "triangles": 179154,
       "experimental": true,
-      "texture_from": "Sol0052"
+      "texture_from": "Sol0009"
      }
     },
     {
@@ -749,10 +749,10 @@
       "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f83afeaaadb86b9a8773cc3c020a32839510bc1b/Sol0011_Z34/viewer/Sol0011_Z34_station_mesh_rover.jpg"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/a81dbe2e22d8bbff4e82694f3132905798fb1455/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0052.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/5cdfe89e4ea42d3547430e8545561bda88324e20/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0009.glb",
       "triangles": 179154,
       "experimental": true,
-      "texture_from": "Sol0052"
+      "texture_from": "Sol0009"
      }
     },
     {
@@ -811,10 +811,10 @@
       "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/f83afeaaadb86b9a8773cc3c020a32839510bc1b/Sol0011_Z34/viewer/Sol0011_Z34_station_mesh_rover.jpg"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/a81dbe2e22d8bbff4e82694f3132905798fb1455/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0052.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/5cdfe89e4ea42d3547430e8545561bda88324e20/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0009.glb",
       "triangles": 179154,
       "experimental": true,
-      "texture_from": "Sol0052"
+      "texture_from": "Sol0009"
      }
     },
     {
@@ -887,10 +887,10 @@
       }
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/a81dbe2e22d8bbff4e82694f3132905798fb1455/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0052.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/5cdfe89e4ea42d3547430e8545561bda88324e20/Sol0011_Z34/viewer/Sol0011_Z34_rover_surface_from_Sol0009.glb",
       "triangles": 179154,
       "experimental": true,
-      "texture_from": "Sol0052"
+      "texture_from": "Sol0009"
      }
     }
    ],
@@ -903,14 +903,14 @@
     11
    ],
    "panorama_rpp": "1.0.8",
-   "rover_from": "Sol0052",
+   "rover_from": "Sol0009",
    "map": [
     13099.1,
     1461.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "a81dbe2e22d8bbff4e82694f3132905798fb1455",
-   "rover_texture_from": "Sol0052"
+   "hf_commit": "5cdfe89e4ea42d3547430e8545561bda88324e20",
+   "rover_texture_from": "Sol0009"
   },
   {
    "id": "Sol0052",
