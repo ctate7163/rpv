@@ -2030,7 +2030,72 @@
     1461.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "e0123e0256d9f0177f84e01e330c5c9eac32178d"
+   "hf_commit": "e0123e0256d9f0177f84e01e330c5c9eac32178d",
+   "station": {
+    "key": "S003D0000",
+    "site": 3,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "3_0",
+    "site": 3,
+    "drive": 0,
+    "sol": 13,
+    "lon": 77.45088572,
+    "lat": 18.44462715,
+    "elev_geoid": -2569.91,
+    "radius": 3391936.53,
+    "easting": 4354494.086,
+    "northing": 1093299.695,
+    "roll": -1.181698,
+    "pitch": -0.025127,
+    "yaw": 130.881569,
+    "tilt": 1.181965113,
+    "dist_total_m": 0.0,
+    "final": "y",
+    "Note": "Site increment, no motion.",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0001_butler_landing_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T19:52:33Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev16",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T11:01:19",
+      "code": "b9f0daed99262925"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T10:51:19",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T11:28:37",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T10:34:57",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T10:50:52",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev16"
+    ]
+   }
   },
   {
    "id": "Sol0011_Z34",
@@ -3055,7 +3120,67 @@
     1461.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "f39e193709103913aab7e039ba664fe45b07e60b"
+   "hf_commit": "f39e193709103913aab7e039ba664fe45b07e60b",
+   "station": {
+    "key": "S003D0000",
+    "site": 3,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "3_0",
+    "site": 3,
+    "drive": 0,
+    "sol": 13,
+    "lon": 77.45088572,
+    "lat": 18.44462715,
+    "elev_geoid": -2569.91,
+    "radius": 3391936.53,
+    "easting": 4354494.086,
+    "northing": 1093299.695,
+    "roll": -1.181698,
+    "pitch": -0.025127,
+    "yaw": 130.881569,
+    "tilt": 1.181965113,
+    "dist_total_m": 0.0,
+    "final": "y",
+    "Note": "Site increment, no motion.",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0001_butler_landing_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T23:57:40Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev16",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T12:16:51",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T14:08:13",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T14:08:50",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev16",
+      "finished": "2026-12-14T15:28:19",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev16"
+    ]
+   }
   },
   {
    "id": "Sol0052",
@@ -4076,7 +4201,72 @@
     1469.0
    ],
    "hosted": "huggingface",
-   "hf_commit": "d35f8e8cb4ec584f8cd59efd9f0144293de1fdfa"
+   "hf_commit": "d35f8e8cb4ec584f8cd59efd9f0144293de1fdfa",
+   "station": {
+    "key": "S003D2046",
+    "site": 3,
+    "drive": 2046
+   },
+   "waypoint": {
+    "RMC": "3_2046",
+    "site": 3,
+    "drive": 2046,
+    "sol": 52,
+    "lon": 77.45213981,
+    "lat": 18.44475241,
+    "elev_geoid": -2569.05,
+    "radius": 3391937.344,
+    "easting": 4354564.594,
+    "northing": 1093307.12,
+    "roll": 0.16586852,
+    "pitch": 0.1811177707,
+    "yaw": 175.2276716,
+    "tilt": 0.245592999,
+    "dist_total_m": 271.717,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0049_van_zyl_overlook",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T23:36:28Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev20",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev20",
+      "finished": "2026-12-14T15:16:38",
+      "code": "f96f120e069cf381"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev20",
+      "finished": "2026-12-14T15:15:15",
+      "code": "f96f120e069cf381"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev20",
+      "finished": "2026-12-14T15:28:57",
+      "code": "f96f120e069cf381"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev20",
+      "finished": "2026-12-14T14:59:03",
+      "code": "f96f120e069cf381"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev20",
+      "finished": "2026-12-14T15:14:45",
+      "code": "f96f120e069cf381"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev20"
+    ]
+   }
   },
   {
    "id": "Sol0072",
@@ -5810,7 +6000,73 @@
     1440.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "480b50c7ffec126b8efa7b3d5e072cc97fafc6f0"
+   "hf_commit": "480b50c7ffec126b8efa7b3d5e072cc97fafc6f0",
+   "station": {
+    "key": "S003D2346",
+    "site": 3,
+    "drive": 2346
+   },
+   "waypoint": {
+    "RMC": "3_2346",
+    "site": 3,
+    "drive": 2346,
+    "sol": 72,
+    "lon": 77.45251746,
+    "lat": 18.44427799,
+    "elev_geoid": -2569.14,
+    "radius": 3391937.334,
+    "easting": 4354585.826,
+    "northing": 1093278.999,
+    "roll": 1.37983039,
+    "pitch": 0.6511347025,
+    "yaw": -170.7445753,
+    "tilt": 1.52572158,
+    "dist_total_m": 308.889,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_near30_S003D2346_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-11T16:46:25Z",
+    "published": "2026-12-11",
+    "rpp_version": "1.1.3.dev15",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T03:09:41",
+      "code": "e9ee0e40e9f43385"
+     },
+     "mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T03:07:36",
+      "code": "e9ee0e40e9f43385"
+     },
+     "ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T08:40:17",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T02:53:18",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T08:30:28",
+      "code": "e9ee0e40e9f43385"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.3.dev15",
+     "1.1.3.dev8"
+    ]
+   }
   },
   {
    "id": "Sol0073",
@@ -7544,7 +7800,73 @@
     1431.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "aa4db36fabddec8a97514d654ccafc032a244f0a"
+   "hf_commit": "aa4db36fabddec8a97514d654ccafc032a244f0a",
+   "station": {
+    "key": "S003D2430",
+    "site": 3,
+    "drive": 2430
+   },
+   "waypoint": {
+    "RMC": "3_2430",
+    "site": 3,
+    "drive": 2430,
+    "sol": 73,
+    "lon": 77.45258734,
+    "lat": 18.44412598,
+    "elev_geoid": -2568.814209,
+    "radius": 3391937.677,
+    "easting": 4354589.755,
+    "northing": 1093269.989,
+    "roll": 1.831513818,
+    "pitch": 1.843752889,
+    "yaw": 156.1862473,
+    "tilt": 2.598597613,
+    "dist_total_m": 318.722,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_near30_S003D2430_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-11T17:22:09Z",
+    "published": "2026-12-11",
+    "rpp_version": "1.1.3.dev15",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T04:19:27",
+      "code": "e9ee0e40e9f43385"
+     },
+     "mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T04:14:10",
+      "code": "e9ee0e40e9f43385"
+     },
+     "ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T09:15:47",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T04:01:04",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T09:03:26",
+      "code": "e9ee0e40e9f43385"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.3.dev15",
+     "1.1.3.dev8"
+    ]
+   }
   },
   {
    "id": "Sol0078_Z34",
@@ -9282,7 +9604,68 @@
     1431.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "2b3c51f180780bef2ae803fdbb8ace8b7dbefad3"
+   "hf_commit": "2b3c51f180780bef2ae803fdbb8ace8b7dbefad3",
+   "station": {
+    "key": "S003D2430",
+    "site": 3,
+    "drive": 2430
+   },
+   "waypoint": {
+    "RMC": "3_2430",
+    "site": 3,
+    "drive": 2430,
+    "sol": 73,
+    "lon": 77.45258734,
+    "lat": 18.44412598,
+    "elev_geoid": -2568.814209,
+    "radius": 3391937.677,
+    "easting": 4354589.755,
+    "northing": 1093269.989,
+    "roll": 1.831513818,
+    "pitch": 1.843752889,
+    "yaw": 156.1862473,
+    "tilt": 2.598597613,
+    "dist_total_m": 318.722,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_near30_S003D2430_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-11T20:14:28Z",
+    "published": "2026-12-11",
+    "rpp_version": "1.1.3.dev15",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T06:25:27",
+      "code": "e9ee0e40e9f43385"
+     },
+     "ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T11:06:36",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T07:36:01",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T11:48:11",
+      "code": "e9ee0e40e9f43385"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.3.dev15",
+     "1.1.3.dev8"
+    ]
+   }
   },
   {
    "id": "Sol0086",
@@ -11016,7 +11399,73 @@
     1433.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "002062f5408af38849cbd38a8d4ee4a6195a1098"
+   "hf_commit": "002062f5408af38849cbd38a8d4ee4a6195a1098",
+   "station": {
+    "key": "S004D0048",
+    "site": 4,
+    "drive": 48
+   },
+   "waypoint": {
+    "RMC": "4_48",
+    "site": 4,
+    "drive": 48,
+    "sol": 86,
+    "lon": 77.45221898,
+    "lat": 18.4441602,
+    "elev_geoid": -2569.2,
+    "radius": 3391937.261,
+    "easting": 4354569.045,
+    "northing": 1093272.017,
+    "roll": -0.4406846099,
+    "pitch": -0.5178794021,
+    "yaw": -141.171123,
+    "tilt": 0.6799975822,
+    "dist_total_m": 341.862,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_near30_S004D0048_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-11T17:59:29Z",
+    "published": "2026-12-11",
+    "rpp_version": "1.1.3.dev15",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T05:32:22",
+      "code": "e9ee0e40e9f43385"
+     },
+     "mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T05:27:21",
+      "code": "e9ee0e40e9f43385"
+     },
+     "ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T09:53:18",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T05:14:14",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.3.dev15",
+      "finished": "2026-12-11T09:41:29",
+      "code": "e9ee0e40e9f43385"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.3.dev15",
+     "1.1.3.dev8"
+    ]
+   }
   },
   {
    "id": "Sol0090_Z34",
@@ -12754,25 +13203,86 @@
     1433.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "79851d76e9a38360d8bcc02a6f7d41cfa6471532"
+   "hf_commit": "79851d76e9a38360d8bcc02a6f7d41cfa6471532",
+   "station": {
+    "key": "S004D0048",
+    "site": 4,
+    "drive": 48
+   },
+   "waypoint": {
+    "RMC": "4_48",
+    "site": 4,
+    "drive": 48,
+    "sol": 86,
+    "lon": 77.45221898,
+    "lat": 18.4441602,
+    "elev_geoid": -2569.2,
+    "radius": 3391937.261,
+    "easting": 4354569.045,
+    "northing": 1093272.017,
+    "roll": -0.4406846099,
+    "pitch": -0.5178794021,
+    "yaw": -141.171123,
+    "tilt": 0.6799975822,
+    "dist_total_m": 341.862,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_near30_S004D0048_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-11T22:30:39Z",
+    "published": "2026-12-11",
+    "rpp_version": "1.1.3.dev16",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T09:09:45",
+      "code": "e9ee0e40e9f43385"
+     },
+     "ods": {
+      "rpp_version": "1.1.3.dev16",
+      "finished": "2026-12-11T13:16:05",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.3.dev8",
+      "finished": "2026-12-10T10:14:40",
+      "code": "e9ee0e40e9f43385"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.3.dev16",
+      "finished": "2026-12-11T13:58:06",
+      "code": "e9ee0e40e9f43385"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.3.dev16",
+     "1.1.3.dev8"
+    ]
+   }
   },
   {
    "id": "Sol0116",
-   "title": "Seitah Overlook (sol 121 zoom ladder site)",
+   "title": "Seitah Overlook",
    "variants": [
     {
      "key": "masked",
      "label": "terrain only",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -12786,18 +13296,18 @@
      "key": "rover",
      "label": "terrain with rover (projected)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_range_log_360_3DTD.jpg"
      },
      "center": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_360_center.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_360_center.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -12812,15 +13322,15 @@
      "key": "rover3d",
      "label": "terrain with rover (3D model)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -12830,15 +13340,15 @@
       "rover_forward_azimuth_deg": 219.89
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
       "triangles": 201198,
       "experimental": true,
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      }
     },
@@ -12846,15 +13356,15 @@
      "key": "terrain3d",
      "label": "3D terrain and rover",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -12864,7 +13374,7 @@
       "rover_forward_azimuth_deg": 219.89
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh.glb",
       "triangles": 751197,
       "move_limit_m": 1.0,
       "fade_m": [
@@ -12874,23 +13384,23 @@
       "experimental": true,
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_img0_etc1s.ktx2",
-        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_img1_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_img1_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
       "triangles": 201198,
       "experimental": true,
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      }
     },
@@ -12898,15 +13408,15 @@
      "key": "scape3d",
      "label": "3D terrain to the horizon and rover",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -12916,8 +13426,8 @@
       "rover_forward_azimuth_deg": 219.89
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape.glb",
-      "triangles": 873061,
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape.glb",
+      "triangles": 873868,
       "move_limit_m": 1.0,
       "fade_m": [
        36.0,
@@ -13141,110 +13651,110 @@
        3.6,
        3.74,
        3.87,
-       3.96,
+       4.0,
        4.13,
        4.13,
-       4.13,
-       4.13,
+       4.17,
+       4.17,
        4.13,
        4.09,
-       3.96,
+       4.0,
        3.91,
-       3.82,
+       3.87,
        3.78,
        3.74,
-       3.56,
+       3.6,
        3.43,
-       3.38,
+       3.43,
        3.47,
        3.6,
        3.74,
        3.96,
-       4.0,
-       4.13,
+       4.09,
        4.17,
+       4.22,
        4.17,
        3.96,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
        3.87,
-       4.0,
+       3.87,
+       3.87,
+       3.82,
+       3.91,
+       3.91,
+       3.91,
+       4.09,
        4.09,
        4.09,
        4.13,
-       4.17,
-       4.22,
-       4.35,
-       4.35,
-       4.31,
-       4.17,
-       4.22,
-       4.17,
        4.22,
        4.26,
-       4.31,
-       4.39,
-       4.53,
-       4.66,
-       4.66,
-       4.66,
-       4.75,
-       4.83,
-       4.83,
-       4.83,
-       4.79,
-       4.75,
-       4.66,
-       4.61,
-       4.48,
        4.35,
-       4.31,
-       4.31,
+       4.35,
+       4.35,
+       4.26,
+       4.26,
+       4.26,
+       4.26,
+       4.26,
        4.35,
        4.44,
+       4.57,
+       4.66,
+       4.75,
+       4.79,
+       4.83,
+       4.92,
+       4.97,
+       4.97,
+       4.97,
+       4.83,
+       4.7,
+       4.61,
+       4.57,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
        4.35,
+       4.39,
+       4.39,
+       4.39,
        4.31,
-       4.35,
-       4.35,
-       4.35,
-       4.31,
-       4.04,
+       4.09,
        3.82,
        3.69,
        3.43,
        3.12,
+       2.68,
+       2.55,
+       2.55,
+       2.42,
+       2.24,
+       2.37,
+       2.42,
        2.64,
-       2.46,
-       2.46,
-       2.37,
-       2.2,
-       2.33,
-       2.37,
-       2.59,
-       2.77,
-       2.77,
-       2.77,
+       2.81,
+       2.81,
+       2.81,
        2.9,
-       2.99,
-       3.16,
+       3.03,
+       3.25,
        3.3,
        3.3,
-       3.34,
+       3.38,
        3.69,
-       3.87,
-       4.04,
-       4.22,
-       4.22,
-       4.22,
-       4.22,
+       3.96,
+       4.13,
+       4.26,
+       4.26,
+       4.31,
+       4.31,
        4.22,
        4.0,
-       3.69,
-       3.47,
+       3.74,
+       3.52,
        3.25,
        2.99,
        2.99,
@@ -13253,40 +13763,40 @@
        2.9,
        2.9,
        2.72,
-       2.42,
+       2.46,
        2.55,
-       2.5,
+       2.55,
        2.42,
        2.37,
        2.2,
        2.02,
        2.02,
        2.02,
+       2.02,
        1.98,
        1.98,
-       1.98,
-       1.89,
+       1.93,
        1.89,
        1.85,
        1.85,
        1.85,
-       1.89,
        1.89,
        1.89,
        1.93,
        1.98,
-       2.02,
-       2.02,
+       1.98,
        2.02,
        2.02,
        2.07,
        2.07,
-       2.02,
+       2.07,
+       2.07,
+       2.07,
        2.02,
        2.02,
        1.89,
        1.89,
-       1.8,
+       1.85,
        1.71,
        1.63,
        1.67,
@@ -13294,29 +13804,29 @@
       ],
       "skyline_step_deg": 1.0,
       "skins": {
-       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_enhlocal.jpg",
-       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_raw.jpg",
-       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_dcs.jpg"
+       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_enhlocal.jpg",
+       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_raw.jpg",
+       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_dcs.jpg"
       },
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_img0_etc1s.ktx2",
-        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_img1_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_img1_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
       "triangles": 201198,
       "experimental": true,
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      }
     },
@@ -13324,15 +13834,15 @@
      "key": "drive3d",
      "label": "Drive the rover (simulation)",
      "views": {
-      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_360_3DTD.jpg",
-      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
-      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
-      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
-      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
-      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
+      "standard": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_360_3DTD.jpg",
+      "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_raw_360_3DTD.jpg",
+      "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_enhlocal_360_3DTD.jpg",
+      "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_dcs_360_3DTD.jpg",
+      "normal map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_normal_360_3DTD.jpg",
+      "distance map": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_range_log_360_3DTD.jpg"
      },
      "ground_mark": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_nadir_mark.png",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_nadir_mark.png",
       "depth_m": 1.9452,
       "radius_m": 0.4459,
       "mark_radius_m": 0.343,
@@ -13342,8 +13852,8 @@
       "rover_forward_azimuth_deg": 219.89
      },
      "station_mesh": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape.glb",
-      "triangles": 873061,
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape.glb",
+      "triangles": 873868,
       "move_limit_m": 1.0,
       "fade_m": [
        36.0,
@@ -13567,110 +14077,110 @@
        3.6,
        3.74,
        3.87,
-       3.96,
+       4.0,
        4.13,
        4.13,
-       4.13,
-       4.13,
+       4.17,
+       4.17,
        4.13,
        4.09,
-       3.96,
+       4.0,
        3.91,
-       3.82,
+       3.87,
        3.78,
        3.74,
-       3.56,
+       3.6,
        3.43,
-       3.38,
+       3.43,
        3.47,
        3.6,
        3.74,
        3.96,
-       4.0,
-       4.13,
+       4.09,
        4.17,
+       4.22,
        4.17,
        3.96,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
-       3.82,
        3.87,
-       4.0,
+       3.87,
+       3.87,
+       3.82,
+       3.91,
+       3.91,
+       3.91,
+       4.09,
        4.09,
        4.09,
        4.13,
-       4.17,
-       4.22,
-       4.35,
-       4.35,
-       4.31,
-       4.17,
-       4.22,
-       4.17,
        4.22,
        4.26,
-       4.31,
-       4.39,
-       4.53,
-       4.66,
-       4.66,
-       4.66,
-       4.75,
-       4.83,
-       4.83,
-       4.83,
-       4.79,
-       4.75,
-       4.66,
-       4.61,
-       4.48,
        4.35,
-       4.31,
-       4.31,
+       4.35,
+       4.35,
+       4.26,
+       4.26,
+       4.26,
+       4.26,
+       4.26,
        4.35,
        4.44,
+       4.57,
+       4.66,
+       4.75,
+       4.79,
+       4.83,
+       4.92,
+       4.97,
+       4.97,
+       4.97,
+       4.83,
+       4.7,
+       4.61,
+       4.57,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
+       4.44,
        4.35,
+       4.39,
+       4.39,
+       4.39,
        4.31,
-       4.35,
-       4.35,
-       4.35,
-       4.31,
-       4.04,
+       4.09,
        3.82,
        3.69,
        3.43,
        3.12,
+       2.68,
+       2.55,
+       2.55,
+       2.42,
+       2.24,
+       2.37,
+       2.42,
        2.64,
-       2.46,
-       2.46,
-       2.37,
-       2.2,
-       2.33,
-       2.37,
-       2.59,
-       2.77,
-       2.77,
-       2.77,
+       2.81,
+       2.81,
+       2.81,
        2.9,
-       2.99,
-       3.16,
+       3.03,
+       3.25,
        3.3,
        3.3,
-       3.34,
+       3.38,
        3.69,
-       3.87,
-       4.04,
-       4.22,
-       4.22,
-       4.22,
-       4.22,
+       3.96,
+       4.13,
+       4.26,
+       4.26,
+       4.31,
+       4.31,
        4.22,
        4.0,
-       3.69,
-       3.47,
+       3.74,
+       3.52,
        3.25,
        2.99,
        2.99,
@@ -13679,40 +14189,40 @@
        2.9,
        2.9,
        2.72,
-       2.42,
+       2.46,
        2.55,
-       2.5,
+       2.55,
        2.42,
        2.37,
        2.2,
        2.02,
        2.02,
        2.02,
+       2.02,
        1.98,
        1.98,
-       1.98,
-       1.89,
+       1.93,
        1.89,
        1.85,
        1.85,
        1.85,
-       1.89,
        1.89,
        1.89,
        1.93,
        1.98,
-       2.02,
-       2.02,
+       1.98,
        2.02,
        2.02,
        2.07,
        2.07,
-       2.02,
+       2.07,
+       2.07,
+       2.07,
        2.02,
        2.02,
        1.89,
        1.89,
-       1.8,
+       1.85,
        1.71,
        1.63,
        1.67,
@@ -13720,17 +14230,17 @@
       ],
       "skyline_step_deg": 1.0,
       "skins": {
-       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_enhlocal.jpg",
-       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_raw.jpg",
-       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_disc_dcs.jpg"
+       "enhanced local": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_enhlocal.jpg",
+       "raw color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_raw.jpg",
+       "dcs color": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_disc_dcs.jpg"
       },
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_img0_etc1s.ktx2",
-        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_scape_img1_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_img0_etc1s.ktx2",
+        "img1": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_scape_img1_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas",
       "drive": {
        "track_m": 2.3,
@@ -13748,34 +14258,100 @@
       }
      },
      "rover_surface": {
-      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
+      "file": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface.glb",
       "triangles": 201198,
       "experimental": true,
       "ktx2": {
        "etc1s": {
-        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
+        "img0": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_rover_rover_surface_img0_etc1s.ktx2"
        }
       },
-      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/c6b139376123fc63b855b573978aa08d46ffca3d/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
+      "rover_full": "https://huggingface.co/datasets/ctate7163/rpp-rpv/resolve/d463f6d4a1d3fe0a176301b95b95877e873629ec/Sol0116/viewer/Sol0116_station_mesh_rover.jpg",
       "rover_layout": "xatlas"
      }
     }
    ],
-   "mppp": "1.1.4.dev23",
-   "rpp": "1.1.4.dev23",
+   "mppp": "1.1.5.dev24",
+   "rpp": "1.1.5.dev24",
    "author": "Christian Tate",
-   "published": "2026-12-14",
-   "site_name": "Seitah Overlook (sol 121 zoom ladder site)",
+   "published": "2026-12-16",
+   "site_name": "Seitah Overlook",
    "sols": [
     116
    ],
-   "rendered": "2026-12-15T05:45:21Z",
+   "rendered": "2026-12-17T00:04:52Z",
    "map": [
     13015.7,
     1132.1
    ],
+   "station": {
+    "key": "S004D1250",
+    "site": 4,
+    "drive": 1250
+   },
+   "waypoint": {
+    "RMC": "4_1250",
+    "site": 4,
+    "drive": 1250,
+    "sol": 116,
+    "lon": 77.44940206,
+    "lat": 18.43906919,
+    "elev_geoid": -2568.073,
+    "radius": 3391939.361,
+    "easting": 4354410.67,
+    "northing": 1092970.249,
+    "roll": 1.906775636,
+    "pitch": 4.017634109,
+    "yaw": -140.0218874,
+    "tilt": 4.446483528,
+    "dist_total_m": 736.828,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0113_seitah_overlook_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-17T00:04:52Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.5.dev24",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:14:05",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:08:22",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.5.dev24",
+      "finished": "2026-12-16T15:57:46",
+      "code": "t:74e3e159812ca020"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T20:50:08",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.5.dev24",
+      "finished": "2026-12-16T15:45:04",
+      "code": "t:a93fe854b1f64bcc"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23",
+     "1.1.5.dev24"
+    ]
+   },
    "hosted": "huggingface",
-   "hf_commit": "c6b139376123fc63b855b573978aa08d46ffca3d"
+   "hf_commit": "d463f6d4a1d3fe0a176301b95b95877e873629ec"
   },
   {
    "id": "Sol0180",
@@ -14796,7 +15372,72 @@
     638.4
    ],
    "hosted": "huggingface",
-   "hf_commit": "9b3bfb122c4723cd20b9ec68c5433dadde64474c"
+   "hf_commit": "9b3bfb122c4723cd20b9ec68c5433dadde64474c",
+   "station": {
+    "key": "S007D0000",
+    "site": 7,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "7_0",
+    "site": 7,
+    "drive": 0,
+    "sol": 180,
+    "lon": 77.44436574,
+    "lat": 18.4307394,
+    "elev_geoid": -2574.524,
+    "radius": 3391934.487,
+    "easting": 4354127.515,
+    "northing": 1092476.503,
+    "roll": 1.597101167,
+    "pitch": 1.165496804,
+    "yaw": -91.66928811,
+    "tilt": 1.977059203,
+    "dist_total_m": 2170.398,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0178_rochette_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T07:04:17Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:33:39",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:24:58",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:54:19",
+      "code": "t:00e99334f076bf16"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:02:38",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:24:31",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0181_Z34",
@@ -15821,7 +16462,67 @@
     638.4
    ],
    "hosted": "huggingface",
-   "hf_commit": "491a4449292589ef46d4ef3a29c77d699512c5c5"
+   "hf_commit": "491a4449292589ef46d4ef3a29c77d699512c5c5",
+   "station": {
+    "key": "S007D0000",
+    "site": 7,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "7_0",
+    "site": 7,
+    "drive": 0,
+    "sol": 180,
+    "lon": 77.44436574,
+    "lat": 18.4307394,
+    "elev_geoid": -2574.524,
+    "radius": 3391934.487,
+    "easting": 4354127.515,
+    "northing": 1092476.503,
+    "roll": 1.597101167,
+    "pitch": 1.165496804,
+    "yaw": -91.66928811,
+    "tilt": 1.977059203,
+    "dist_total_m": 2170.398,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0178_rochette_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T11:26:49Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T23:23:38",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T01:25:48",
+      "code": "t:0a79ac6734fd40df"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T01:26:31",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T02:52:08",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0204",
@@ -16842,7 +17543,72 @@
     796.0
    ],
    "hosted": "huggingface",
-   "hf_commit": "6f75ba65c2fac77e36b8fcf5ea0a6ca078b89f13"
+   "hf_commit": "6f75ba65c2fac77e36b8fcf5ea0a6ca078b89f13",
+   "station": {
+    "key": "S007D1836",
+    "site": 7,
+    "drive": 1836
+   },
+   "waypoint": {
+    "RMC": "7_1836",
+    "site": 7,
+    "drive": 1836,
+    "sol": 204,
+    "lon": 77.44241011,
+    "lat": 18.43339824,
+    "elev_geoid": -2573.581543,
+    "radius": 3391935.14,
+    "easting": 4354017.564,
+    "northing": 1092634.105,
+    "roll": -6.460372387,
+    "pitch": 3.569535268,
+    "yaw": -49.71926834,
+    "tilt": 7.377258052,
+    "dist_total_m": 2545.137,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0204_village_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T12:24:28Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:03:53",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:56:48",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:16:51",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:42:08",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:56:17",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0209_Z34",
@@ -17867,7 +18633,67 @@
     796.0
    ],
    "hosted": "huggingface",
-   "hf_commit": "fecaae8b9e02ad283947796bac57f0881e3b80bb"
+   "hf_commit": "fecaae8b9e02ad283947796bac57f0881e3b80bb",
+   "station": {
+    "key": "S007D1836",
+    "site": 7,
+    "drive": 1836
+   },
+   "waypoint": {
+    "RMC": "7_1836",
+    "site": 7,
+    "drive": 1836,
+    "sol": 204,
+    "lon": 77.44241011,
+    "lat": 18.43339824,
+    "elev_geoid": -2573.581543,
+    "radius": 3391935.14,
+    "easting": 4354017.564,
+    "northing": 1092634.105,
+    "roll": -6.460372387,
+    "pitch": 3.569535268,
+    "yaw": -49.71926834,
+    "tilt": 7.377258052,
+    "dist_total_m": 2545.137,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0204_village_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T17:58:38Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T07:00:58",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T08:17:10",
+      "code": "t:0a79ac6734fd40df"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T08:17:41",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T09:27:21",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0210",
@@ -18891,7 +19717,72 @@
     818.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "66f7009f9cc290953ab5d67367d4801272701e0b"
+   "hf_commit": "66f7009f9cc290953ab5d67367d4801272701e0b",
+   "station": {
+    "key": "S007D2050",
+    "site": 7,
+    "drive": 2050
+   },
+   "waypoint": {
+    "RMC": "7_2050",
+    "site": 7,
+    "drive": 2050,
+    "sol": 210,
+    "lon": 77.44212095,
+    "lat": 18.4337851,
+    "elev_geoid": -2573.32,
+    "radius": 3391935.257,
+    "easting": 4354001.307,
+    "northing": 1092657.036,
+    "roll": -5.221585679,
+    "pitch": 4.495777185,
+    "yaw": 27.66049468,
+    "tilt": 6.886287781,
+    "dist_total_m": 2597.484,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0204_village_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T14:41:33Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:29:17",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:16:51",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T06:10:59",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:41:02",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:16:22",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0213_Z34",
@@ -19916,7 +20807,67 @@
     818.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "ac7327ad8cf2ad3eb81a0e78c8ae416d777164b3"
+   "hf_commit": "ac7327ad8cf2ad3eb81a0e78c8ae416d777164b3",
+   "station": {
+    "key": "S007D2050",
+    "site": 7,
+    "drive": 2050
+   },
+   "waypoint": {
+    "RMC": "7_2050",
+    "site": 7,
+    "drive": 2050,
+    "sol": 210,
+    "lon": 77.44212095,
+    "lat": 18.4337851,
+    "elev_geoid": -2573.32,
+    "radius": 3391935.257,
+    "easting": 4354001.307,
+    "northing": 1092657.036,
+    "roll": -5.221585679,
+    "pitch": 4.495777185,
+    "yaw": 27.66049468,
+    "tilt": 6.886287781,
+    "dist_total_m": 2597.484,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0204_village_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T21:15:02Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T10:11:26",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:34:39",
+      "code": "t:0a79ac6734fd40df"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:35:18",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T12:43:20",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0248",
@@ -20937,7 +21888,72 @@
     829.5
    ],
    "hosted": "huggingface",
-   "hf_commit": "d3d7e1eaee9610bcbe33c7773a93978270725abc"
+   "hf_commit": "d3d7e1eaee9610bcbe33c7773a93978270725abc",
+   "station": {
+    "key": "S008D0000",
+    "site": 8,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "8_0",
+    "site": 8,
+    "drive": 0,
+    "sol": 248,
+    "lon": 77.44301922,
+    "lat": 18.43396406,
+    "elev_geoid": -2569.154,
+    "radius": 3391939.403,
+    "easting": 4354051.81,
+    "northing": 1092667.644,
+    "roll": -5.23489432,
+    "pitch": 3.685543411,
+    "yaw": 70.14726204,
+    "tilt": 6.399181256,
+    "dist_total_m": 2660.222,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0238_seitah_north_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T22:27:33Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:55:00",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:48:20",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T14:16:48",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:33:43",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:47:50",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0265_Z34",
@@ -21962,7 +22978,67 @@
     829.5
    ],
    "hosted": "huggingface",
-   "hf_commit": "d4438cb72e186ea90eb110051766c062cdfc72b5"
+   "hf_commit": "d4438cb72e186ea90eb110051766c062cdfc72b5",
+   "station": {
+    "key": "S008D0000",
+    "site": 8,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "8_0",
+    "site": 8,
+    "drive": 0,
+    "sol": 248,
+    "lon": 77.44301922,
+    "lat": 18.43396406,
+    "elev_geoid": -2569.154,
+    "radius": 3391939.403,
+    "easting": 4354051.81,
+    "northing": 1092667.644,
+    "roll": -5.23489432,
+    "pitch": 3.685543411,
+    "yaw": 70.14726204,
+    "tilt": 6.399181256,
+    "dist_total_m": 2660.222,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0238_seitah_north_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T02:35:39Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T15:04:43",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T16:51:16",
+      "code": "t:0a79ac6734fd40df"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T16:51:53",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T17:53:03",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0286",
@@ -22983,7 +24059,72 @@
     752.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "70f1167c03da3ad1c45977fa743cac97b87289fc"
+   "hf_commit": "70f1167c03da3ad1c45977fa743cac97b87289fc",
+   "station": {
+    "key": "S009D0000",
+    "site": 9,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "9_0",
+    "site": 9,
+    "drive": 0,
+    "sol": 286,
+    "lon": 77.44137302,
+    "lat": 18.43266059,
+    "elev_geoid": -2574.4375,
+    "radius": 3391934.27,
+    "easting": 4353959.256,
+    "northing": 1092590.381,
+    "roll": 0.89100595,
+    "pitch": 8.738818098,
+    "yaw": -129.037558,
+    "tilt": 8.783772974,
+    "dist_total_m": 2813.614,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0201_issole_seitah_south_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T03:41:14Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T19:15:02",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T19:06:03",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T19:31:39",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T18:51:29",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T19:05:35",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0369_Z34",
@@ -24007,7 +25148,67 @@
     1418.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "37ac9b22998a70ca8f97e1887e9c5b6e4292e1f5"
+   "hf_commit": "37ac9b22998a70ca8f97e1887e9c5b6e4292e1f5",
+   "station": {
+    "key": "S011D0108",
+    "site": 11,
+    "drive": 108
+   },
+   "waypoint": {
+    "RMC": "11_108",
+    "site": 11,
+    "drive": 108,
+    "sol": 362,
+    "lon": 77.45243445,
+    "lat": 18.44390163,
+    "elev_geoid": -2568.722168,
+    "radius": 3391937.857,
+    "easting": 4354581.159,
+    "northing": 1093256.69,
+    "roll": 2.609313385,
+    "pitch": 1.104579875,
+    "yaw": -162.7067392,
+    "tilt": 2.833331857,
+    "dist_total_m": 4785.853,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0072_chal_rocks_large_zcam",
+    "dense_workspace": "dense_block_chal_rocks_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T04:35:39Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev22",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev22",
+      "finished": "2026-12-14T17:24:07",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev22",
+      "finished": "2026-12-14T18:39:25",
+      "code": "t:d5952c574c22544d"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev22",
+      "finished": "2026-12-14T18:40:21",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev22",
+      "finished": "2026-12-14T19:52:46",
+      "code": "t:b6c95affd5f1c21c"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev22"
+    ]
+   }
   },
   {
    "id": "Sol0422",
@@ -25028,7 +26229,72 @@
     1813.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "b583369bace4d42da18a1751fdf295fa15b5ae81"
+   "hf_commit": "b583369bace4d42da18a1751fdf295fa15b5ae81",
+   "station": {
+    "key": "S024D0000",
+    "site": 24,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "24_0",
+    "site": 24,
+    "drive": 0,
+    "sol": 422,
+    "lon": 77.40142219,
+    "lat": 18.45056632,
+    "elev_geoid": -2526.464844,
+    "radius": 3391979.729,
+    "easting": 4351713.115,
+    "northing": 1093651.738,
+    "roll": 4.045510112,
+    "pitch": -1.221684863,
+    "yaw": 14.86653283,
+    "tilt": 4.225657913,
+    "dist_total_m": 10609.949,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0421_enchanted_lake_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T05:04:54Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:24:08",
+      "code": "t:5f79cafd9167b4db"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:16:11",
+      "code": "t:6f8efce5f49a9393"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:47:32",
+      "code": "t:668a144191888302"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:03:14",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:15:38",
+      "code": "t:fc35a324b6d72c09"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0425_Z34",
@@ -26053,7 +27319,67 @@
     1813.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "a66207217e5b084984d74b3ab0baa837cd51ab07"
+   "hf_commit": "a66207217e5b084984d74b3ab0baa837cd51ab07",
+   "station": {
+    "key": "S024D0000",
+    "site": 24,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "24_0",
+    "site": 24,
+    "drive": 0,
+    "sol": 422,
+    "lon": 77.40142219,
+    "lat": 18.45056632,
+    "elev_geoid": -2526.464844,
+    "radius": 3391979.729,
+    "easting": 4351713.115,
+    "northing": 1093651.738,
+    "roll": 4.045510112,
+    "pitch": -1.221684863,
+    "yaw": 14.86653283,
+    "tilt": 4.225657913,
+    "dist_total_m": 10609.949,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0421_enchanted_lake_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T08:27:05Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T22:35:20",
+      "code": "t:9e821afc1a6bf622"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T23:23:25",
+      "code": "t:c0631ce9c14f1d4c"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T23:24:21",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T00:00:47",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0449",
@@ -27074,7 +28400,72 @@
     2225.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "f6b27a871ce20c181e776a21f9fa4e2a939d61d3"
+   "hf_commit": "f6b27a871ce20c181e776a21f9fa4e2a939d61d3",
+   "station": {
+    "key": "S026D0000",
+    "site": 26,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "26_0",
+    "site": 26,
+    "drive": 0,
+    "sol": 449,
+    "lon": 77.40630146,
+    "lat": 18.45750967,
+    "elev_geoid": -2534.77832,
+    "radius": 3391970.112,
+    "easting": 4351987.44,
+    "northing": 1094063.303,
+    "roll": -5.741731478,
+    "pitch": -9.283178185,
+    "yaw": -153.6908035,
+    "tilt": 10.90209618,
+    "dist_total_m": 11612.549,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0449_rose_river_falls_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T12:31:32Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T03:51:57",
+      "code": "t:5f79cafd9167b4db"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T03:43:56",
+      "code": "t:6f8efce5f49a9393"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T04:13:34",
+      "code": "t:668a144191888302"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T03:30:17",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T03:43:32",
+      "code": "t:fc35a324b6d72c09"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0454_Z34",
@@ -28099,7 +29490,67 @@
     2225.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "bfe46b4601921727dceb8675f6f1e481ba2a07fd"
+   "hf_commit": "bfe46b4601921727dceb8675f6f1e481ba2a07fd",
+   "station": {
+    "key": "S026D0000",
+    "site": 26,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "26_0",
+    "site": 26,
+    "drive": 0,
+    "sol": 449,
+    "lon": 77.40630146,
+    "lat": 18.45750967,
+    "elev_geoid": -2534.77832,
+    "radius": 3391970.112,
+    "easting": 4351987.44,
+    "northing": 1094063.303,
+    "roll": -5.741731478,
+    "pitch": -9.283178185,
+    "yaw": -153.6908035,
+    "tilt": 10.90209618,
+    "dist_total_m": 11612.549,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0449_rose_river_falls_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T15:14:04Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T04:45:56",
+      "code": "t:9e821afc1a6bf622"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T05:52:02",
+      "code": "t:c0631ce9c14f1d4c"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T05:52:28",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T06:45:16",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0461",
@@ -29120,7 +30571,72 @@
     2295.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "3ee20f45f8d0277cda9820921525f054239cf18e"
+   "hf_commit": "3ee20f45f8d0277cda9820921525f054239cf18e",
+   "station": {
+    "key": "S026D0630",
+    "site": 26,
+    "drive": 630
+   },
+   "waypoint": {
+    "RMC": "26_630",
+    "site": 26,
+    "drive": 630,
+    "sol": 461,
+    "lon": 77.40614454,
+    "lat": 18.4586918,
+    "elev_geoid": -2523.304199,
+    "radius": 3391981.411,
+    "easting": 4351978.618,
+    "northing": 1094133.373,
+    "roll": -9.23824812,
+    "pitch": -0.4875755873,
+    "yaw": -110.0997088,
+    "tilt": 9.250994246,
+    "dist_total_m": 11712.189,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T16:47:13Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:17:50",
+      "code": "t:d4385915763b7b5d"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:09:41",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:39:00",
+      "code": "t:ce9535bbe66e81f2"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T07:46:04",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:08:59",
+      "code": "t:ed4efeef71293f76"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0474",
@@ -30141,7 +31657,72 @@
     2305.0
    ],
    "hosted": "huggingface",
-   "hf_commit": "c4b677ae6b21545d0d2c7ebfcce3340565a6f8ae"
+   "hf_commit": "c4b677ae6b21545d0d2c7ebfcce3340565a6f8ae",
+   "station": {
+    "key": "S026D0850",
+    "site": 26,
+    "drive": 850
+   },
+   "waypoint": {
+    "RMC": "26_850",
+    "site": 26,
+    "drive": 850,
+    "sol": 474,
+    "lon": 77.40609995,
+    "lat": 18.4588559,
+    "elev_geoid": -2521.59082,
+    "radius": 3391983.516,
+    "easting": 4351976.111,
+    "northing": 1094143.1,
+    "roll": 10.96130525,
+    "pitch": 11.75127782,
+    "yaw": 30.56769715,
+    "tilt": 16.01715288,
+    "dist_total_m": 11742.85,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T06:39:46Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:54:28",
+      "code": "t:d4385915763b7b5d"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:44:08",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T22:28:28",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:09:12",
+      "code": "t:d887939425877337"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T21:43:00",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0477",
@@ -31162,7 +32743,72 @@
     2307.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "01492fc4c8a96abf55656e430fa12e1493597bd1"
+   "hf_commit": "01492fc4c8a96abf55656e430fa12e1493597bd1",
+   "station": {
+    "key": "S026D1004",
+    "site": 26,
+    "drive": 1004
+   },
+   "waypoint": {
+    "RMC": "26_1004",
+    "site": 26,
+    "drive": 1004,
+    "sol": 477,
+    "lon": 77.40616768,
+    "lat": 18.45889532,
+    "elev_geoid": -2520.852539,
+    "radius": 3391983.897,
+    "easting": 4351979.919,
+    "northing": 1094145.437,
+    "roll": 5.671433211,
+    "pitch": 12.76416144,
+    "yaw": 8.442092164,
+    "tilt": 13.94828827,
+    "dist_total_m": 11754.016,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T18:31:03Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T10:03:40",
+      "code": "t:a8b0f077c7ffb3da"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T09:55:10",
+      "code": "t:6f8efce5f49a9393"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T10:23:25",
+      "code": "t:668a144191888302"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T09:34:29",
+      "code": "t:d887939425877337"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T09:54:29",
+      "code": "t:7b9bfddb99dccb3c"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0484_Z34",
@@ -32907,7 +34553,67 @@
     2307.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "84e4f13c1400470a6277b57bc58681201c87c5a8"
+   "hf_commit": "84e4f13c1400470a6277b57bc58681201c87c5a8",
+   "station": {
+    "key": "S026D1004",
+    "site": 26,
+    "drive": 1004
+   },
+   "waypoint": {
+    "RMC": "26_1004",
+    "site": 26,
+    "drive": 1004,
+    "sol": 477,
+    "lon": 77.40616768,
+    "lat": 18.45889532,
+    "elev_geoid": -2520.852539,
+    "radius": 3391983.897,
+    "easting": 4351979.919,
+    "northing": 1094145.437,
+    "roll": 5.671433211,
+    "pitch": 12.76416144,
+    "yaw": 8.442092164,
+    "tilt": 13.94828827,
+    "dist_total_m": 11754.016,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T06:10:19Z",
+    "published": "2026-12-13",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T19:52:56",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T20:56:52",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T20:57:53",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T21:45:26",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol0502",
@@ -34648,7 +36354,72 @@
     2292.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "043f0c3d3f6b39ddc11db6835caa023785ced776"
+   "hf_commit": "043f0c3d3f6b39ddc11db6835caa023785ced776",
+   "station": {
+    "key": "S026D1222",
+    "site": 26,
+    "drive": 1222
+   },
+   "waypoint": {
+    "RMC": "26_1222",
+    "site": 26,
+    "drive": 1222,
+    "sol": 502,
+    "lon": 77.40592495,
+    "lat": 18.45864728,
+    "elev_geoid": -2523.167969,
+    "radius": 3391981.515,
+    "easting": 4351966.272,
+    "northing": 1094130.734,
+    "roll": -14.23768937,
+    "pitch": -1.871436595,
+    "yaw": -107.7939695,
+    "tilt": 14.35763497,
+    "dist_total_m": 11776.873,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T03:22:51Z",
+    "published": "2026-12-13",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T19:04:39",
+      "code": "b9f0daed99262925"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T18:57:34",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T19:16:48",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T18:44:39",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T18:57:01",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol0518_Z34",
@@ -36393,7 +38164,67 @@
     2292.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "2fdeed08f1d18ac5333fc1f75f50dab9e572d059"
+   "hf_commit": "2fdeed08f1d18ac5333fc1f75f50dab9e572d059",
+   "station": {
+    "key": "S026D1222",
+    "site": 26,
+    "drive": 1222
+   },
+   "waypoint": {
+    "RMC": "26_1222",
+    "site": 26,
+    "drive": 1222,
+    "sol": 502,
+    "lon": 77.40592495,
+    "lat": 18.45864728,
+    "elev_geoid": -2523.167969,
+    "radius": 3391981.515,
+    "easting": 4351966.272,
+    "northing": 1094130.734,
+    "roll": -14.23768937,
+    "pitch": -1.871436595,
+    "yaw": -107.7939695,
+    "tilt": 14.35763497,
+    "dist_total_m": 11776.873,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0460_rockytop_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T09:32:06Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T22:31:30",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-13T23:59:32",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T00:00:07",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T01:06:45",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol0565",
@@ -37414,7 +39245,72 @@
     1823.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "927a162a0e5a23f587a87d032d19ae65a5f60ee7"
+   "hf_commit": "927a162a0e5a23f587a87d032d19ae65a5f60ee7",
+   "station": {
+    "key": "S029D0000",
+    "site": 29,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "29_0",
+    "site": 29,
+    "drive": 0,
+    "sol": 565,
+    "lon": 77.4014403,
+    "lat": 18.45072631,
+    "elev_geoid": -2526.525146,
+    "radius": 3391979.649,
+    "easting": 4351714.133,
+    "northing": 1093661.221,
+    "roll": -1.259397879,
+    "pitch": 4.217710313,
+    "yaw": -170.7172707,
+    "tilt": 4.401397193,
+    "dist_total_m": 12811.044,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0421_enchanted_lake_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T06:12:18Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:49:24",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:42:18",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T22:04:20",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:27:23",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:41:46",
+      "code": "t:6ff8aaad5e733af1"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0569_Z34",
@@ -38439,7 +40335,67 @@
     1823.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "31f0698ef7bde811aeab300fcc54617b42416481"
+   "hf_commit": "31f0698ef7bde811aeab300fcc54617b42416481",
+   "station": {
+    "key": "S029D0000",
+    "site": 29,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "29_0",
+    "site": 29,
+    "drive": 0,
+    "sol": 565,
+    "lon": 77.4014403,
+    "lat": 18.45072631,
+    "elev_geoid": -2526.525146,
+    "radius": 3391979.649,
+    "easting": 4351714.133,
+    "northing": 1093661.221,
+    "roll": -1.259397879,
+    "pitch": 4.217710313,
+    "yaw": -170.7172707,
+    "tilt": 4.401397193,
+    "dist_total_m": 12811.044,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0421_enchanted_lake_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T11:20:41Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T00:42:04",
+      "code": "t:9e821afc1a6bf622"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T01:56:40",
+      "code": "t:c0631ce9c14f1d4c"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T01:57:11",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T02:52:44",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0784",
@@ -39460,7 +41416,72 @@
     3719.9
    ],
    "hosted": "huggingface",
-   "hf_commit": "e76bd5d657198c5ecb2a8248ffdcb140e431fe24"
+   "hf_commit": "e76bd5d657198c5ecb2a8248ffdcb140e431fe24",
+   "station": {
+    "key": "S039D0926",
+    "site": 39,
+    "drive": 926
+   },
+   "waypoint": {
+    "RMC": "39_926",
+    "site": 39,
+    "drive": 926,
+    "sol": 784,
+    "lon": 77.36863151,
+    "lat": 18.48272659,
+    "elev_geoid": -2421.568848,
+    "radius": 3392080.292,
+    "easting": 4349869.536,
+    "northing": 1095558.028,
+    "roll": -3.843237415,
+    "pitch": 10.46319438,
+    "yaw": -139.120871,
+    "tilt": 11.13931334,
+    "dist_total_m": 18549.572,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0784_belva_crater_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T16:11:19Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T07:48:22",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T07:41:03",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:03:16",
+      "code": "t:4941d846e6f9843f"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T07:25:25",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T07:40:28",
+      "code": "t:1c7b15e8cbf613e9"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol0797",
@@ -40481,7 +42502,70 @@
     3716.3
    ],
    "hosted": "huggingface",
-   "hf_commit": "1dac40fc73d502a9e913ec742197fd3c37b08938"
+   "hf_commit": "1dac40fc73d502a9e913ec742197fd3c37b08938",
+   "station": {
+    "key": "S039D1170",
+    "site": 39,
+    "drive": 1170
+   },
+   "waypoint": {
+    "RMC": "39_1170",
+    "site": 39,
+    "drive": 1170,
+    "sol": 797,
+    "lon": 77.36861576,
+    "lat": 18.48266584,
+    "elev_geoid": -2421.071533,
+    "radius": 3392080.934,
+    "easting": 4349868.65,
+    "northing": 1095554.427,
+    "roll": 15.06603936,
+    "pitch": -0.909320495,
+    "yaw": -24.19243383,
+    "tilt": 15.09282146,
+    "dist_total_m": 18580.921,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_0784_belva_crater_zcam"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T18:06:00Z",
+    "published": "2026-12-16",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T09:07:40",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:58:26",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T09:44:40",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:33:32",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-16T08:57:48",
+      "code": "t:b2b2bfef1480cfb6"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1411",
@@ -41502,7 +43586,72 @@
     2296.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "556a41dfa9635b6448083f606aaf82f68084fd2c"
+   "hf_commit": "556a41dfa9635b6448083f606aaf82f68084fd2c",
+   "station": {
+    "key": "S068D0142",
+    "site": 68,
+    "drive": 142
+   },
+   "waypoint": {
+    "RMC": "68_142",
+    "site": 68,
+    "drive": 142,
+    "sol": 1411,
+    "lon": 77.26493165,
+    "lat": 18.458706,
+    "elev_geoid": -1811.252441,
+    "radius": 3392700.556,
+    "easting": 4344039.255,
+    "northing": 1094134.215,
+    "roll": 10.08099369,
+    "pitch": -8.180955389,
+    "yaw": -138.2721998,
+    "tilt": 12.95613623,
+    "dist_total_m": 33073.575,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1359_south_arm_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T14:35:03Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:52:16",
+      "code": "t:d4385915763b7b5d"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:41:11",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T06:17:29",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:25:10",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T05:40:41",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1412_Z34",
@@ -42527,7 +44676,67 @@
     2296.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "7e1abaa0d6ff9ea5b543ea41e7bc8351fea02f84"
+   "hf_commit": "7e1abaa0d6ff9ea5b543ea41e7bc8351fea02f84",
+   "station": {
+    "key": "S068D0142",
+    "site": 68,
+    "drive": 142
+   },
+   "waypoint": {
+    "RMC": "68_142",
+    "site": 68,
+    "drive": 142,
+    "sol": 1411,
+    "lon": 77.26493165,
+    "lat": 18.458706,
+    "elev_geoid": -1811.252441,
+    "radius": 3392700.556,
+    "easting": 4344039.255,
+    "northing": 1094134.215,
+    "roll": 10.08099369,
+    "pitch": -8.180955389,
+    "yaw": -138.2721998,
+    "tilt": 12.95613623,
+    "dist_total_m": 33073.575,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1359_south_arm_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T18:01:46Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T06:55:17",
+      "code": "t:8bc643ddc02af66e"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T08:15:49",
+      "code": "t:0a79ac6734fd40df"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T08:16:27",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T09:30:42",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1454",
@@ -43548,7 +45757,72 @@
     2509.4
    ],
    "hosted": "huggingface",
-   "hf_commit": "704eaa1122f702ba2e1cf5e8ac7c682a0da57428"
+   "hf_commit": "704eaa1122f702ba2e1cf5e8ac7c682a0da57428",
+   "station": {
+    "key": "S071D0056",
+    "site": 71,
+    "drive": 56
+   },
+   "waypoint": {
+    "RMC": "71_56",
+    "site": 71,
+    "drive": 56,
+    "sol": 1454,
+    "lon": 77.25766841,
+    "lat": 18.46230479,
+    "elev_geoid": -1927.176392,
+    "radius": 3392585.338,
+    "easting": 4343630.896,
+    "northing": 1094347.532,
+    "roll": -17.14525517,
+    "pitch": 1.514114917,
+    "yaw": -106.3813457,
+    "tilt": 17.20998184,
+    "dist_total_m": 33647.003,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1451_bell_island",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T13:04:45Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:41:12",
+      "code": "t:d4385915763b7b5d"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:33:48",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:57:14",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:17:57",
+      "code": "t:d887939425877337"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T04:33:18",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1601",
@@ -44569,7 +46843,72 @@
     1637.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "c3e04d37027b6be1f9c497108f3544cf2263c9a5"
+   "hf_commit": "c3e04d37027b6be1f9c497108f3544cf2263c9a5",
+   "station": {
+    "key": "S078D4716",
+    "site": 78,
+    "drive": 4716
+   },
+   "waypoint": {
+    "RMC": "78_4716",
+    "site": 78,
+    "drive": 4716,
+    "sol": 1601,
+    "lon": 77.2638832,
+    "lat": 18.44758848,
+    "elev_geoid": -1880.587524,
+    "radius": 3392632.826,
+    "easting": 4343980.308,
+    "northing": 1093475.227,
+    "roll": -0.158024868,
+    "pitch": 15.02054961,
+    "yaw": 52.50209867,
+    "tilt": 15.02136171,
+    "dist_total_m": 37340.637,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1601_taylorfjellet_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T19:46:32Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:21:33",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:11:19",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:36:51",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T10:48:36",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T11:10:05",
+      "code": "t:6ff8aaad5e733af1"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1603_Z34",
@@ -45594,7 +47933,67 @@
     1637.1
    ],
    "hosted": "huggingface",
-   "hf_commit": "b7e125a5ea52a16ab098813a2340a25621c2d7c7"
+   "hf_commit": "b7e125a5ea52a16ab098813a2340a25621c2d7c7",
+   "station": {
+    "key": "S078D4716",
+    "site": 78,
+    "drive": 4716
+   },
+   "waypoint": {
+    "RMC": "78_4716",
+    "site": 78,
+    "drive": 4716,
+    "sol": 1601,
+    "lon": 77.2638832,
+    "lat": 18.44758848,
+    "elev_geoid": -1880.587524,
+    "radius": 3392632.826,
+    "easting": 4343980.308,
+    "northing": 1093475.227,
+    "roll": -0.158024868,
+    "pitch": 15.02054961,
+    "yaw": 52.50209867,
+    "tilt": 15.02136171,
+    "dist_total_m": 37340.637,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1601_taylorfjellet_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T01:11:38Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:53:32",
+      "code": "t:9e821afc1a6bf622"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T15:23:03",
+      "code": "t:c0631ce9c14f1d4c"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T15:24:32",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T16:38:38",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1615",
@@ -46615,7 +49014,72 @@
     1640.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "952de23b76de38268493d4df157d6e92b7ca591f"
+   "hf_commit": "952de23b76de38268493d4df157d6e92b7ca591f",
+   "station": {
+    "key": "S079D0198",
+    "site": 79,
+    "drive": 198
+   },
+   "waypoint": {
+    "RMC": "79_198",
+    "site": 79,
+    "drive": 198,
+    "sol": 1615,
+    "lon": 77.26435779,
+    "lat": 18.44764128,
+    "elev_geoid": -1874.490356,
+    "radius": 3392638.832,
+    "easting": 4344006.991,
+    "northing": 1093478.357,
+    "roll": -8.56555861,
+    "pitch": 10.70875072,
+    "yaw": 20.87352926,
+    "tilt": 13.68168664,
+    "dist_total_m": 37374.801,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1601_taylorfjellet_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T21:22:12Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:01:18",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T12:52:50",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T13:15:18",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T12:37:19",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T12:52:08",
+      "code": "t:6ff8aaad5e733af1"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1618_Z34",
@@ -47640,7 +50104,67 @@
     1640.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "ee0107a91129a17cb2d343192426cd1373a248d4"
+   "hf_commit": "ee0107a91129a17cb2d343192426cd1373a248d4",
+   "station": {
+    "key": "S079D0198",
+    "site": 79,
+    "drive": 198
+   },
+   "waypoint": {
+    "RMC": "79_198",
+    "site": 79,
+    "drive": 198,
+    "sol": 1615,
+    "lon": 77.26435779,
+    "lat": 18.44764128,
+    "elev_geoid": -1874.490356,
+    "radius": 3392638.832,
+    "easting": 4344006.991,
+    "northing": 1093478.357,
+    "roll": -8.56555861,
+    "pitch": 10.70875072,
+    "yaw": 20.87352926,
+    "tilt": 13.68168664,
+    "dist_total_m": 37374.801,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1601_taylorfjellet_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T04:21:22Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T17:47:00",
+      "code": "t:9e821afc1a6bf622"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T18:58:11",
+      "code": "t:c0631ce9c14f1d4c"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T18:58:54",
+      "code": "t:efb2845c548dc745"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T19:53:42",
+      "code": "t:89942b82aff8113d"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1635",
@@ -48664,7 +51188,72 @@
     1643.0
    ],
    "hosted": "huggingface",
-   "hf_commit": "4b46dc50ded420720ee28f42f6b86121bb9b0af0"
+   "hf_commit": "4b46dc50ded420720ee28f42f6b86121bb9b0af0",
+   "station": {
+    "key": "S079D0732",
+    "site": 79,
+    "drive": 732
+   },
+   "waypoint": {
+    "RMC": "79_732",
+    "site": 79,
+    "drive": 732,
+    "sol": 1635,
+    "lon": 77.26421933,
+    "lat": 18.44768835,
+    "elev_geoid": -1875.728027,
+    "radius": 3392637.567,
+    "easting": 4343999.206,
+    "northing": 1093481.147,
+    "roll": -13.47819404,
+    "pitch": -3.177206642,
+    "yaw": -36.83763584,
+    "tilt": 13.84086069,
+    "dist_total_m": 37436.956,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1601_taylorfjellet_zcam",
+    "dense_workspace": "dense_block_taylorfjellet_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-16T07:13:21Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:52:41",
+      "code": "t:6bf7822aed02bbb3"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:32:43",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T22:42:24",
+      "code": "t:b7b38071a04b4565"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T20:50:02",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T21:31:46",
+      "code": "t:6ff8aaad5e733af1"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1947",
@@ -50405,7 +52994,72 @@
     918.6
    ],
    "hosted": "huggingface",
-   "hf_commit": "b951943223b2f5e3605d1d877ac713c552c2b106"
+   "hf_commit": "b951943223b2f5e3605d1d877ac713c552c2b106",
+   "station": {
+    "key": "S091D0000",
+    "site": 91,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "91_0",
+    "site": 91,
+    "drive": 0,
+    "sol": 1947,
+    "lon": 77.23290872,
+    "lat": 18.43546757,
+    "elev_geoid": -1938.314453,
+    "radius": -9999.0,
+    "easting": 4342238.841,
+    "northing": 1092756.764,
+    "roll": -3.23110651,
+    "pitch": 8.113478262,
+    "yaw": 4.454771292,
+    "tilt": 8.729185958,
+    "dist_total_m": 44967.045,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1948_hippo_pools_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T13:44:25Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T05:23:39",
+      "code": "b9f0daed99262925"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T05:16:37",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T05:38:37",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T05:01:49",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T05:16:09",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol1955",
@@ -52146,7 +54800,72 @@
     926.4
    ],
    "hosted": "huggingface",
-   "hf_commit": "b80664f69ed89bc562e84b5f54e687b15242f4bb"
+   "hf_commit": "b80664f69ed89bc562e84b5f54e687b15242f4bb",
+   "station": {
+    "key": "S091D0124",
+    "site": 91,
+    "drive": 124
+   },
+   "waypoint": {
+    "RMC": "91_124",
+    "site": 91,
+    "drive": 124,
+    "sol": 1955,
+    "lon": 77.232871,
+    "lat": 18.43559862,
+    "elev_geoid": -1937.453125,
+    "radius": -9999.0,
+    "easting": 4342236.72,
+    "northing": 1092764.532,
+    "roll": -4.57276505,
+    "pitch": 9.160570416,
+    "yaw": 1.294814761,
+    "tilt": 10.22974487,
+    "dist_total_m": 44976.465,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1948_hippo_pools_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T14:46:16Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T06:24:37",
+      "code": "b9f0daed99262925"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T06:17:31",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T06:40:21",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T06:01:51",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T06:17:01",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol1965",
@@ -53167,7 +55886,72 @@
     1018.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "3ea6d64ac45cc5f1f5e08e00c548a0c57c7d32fc"
+   "hf_commit": "3ea6d64ac45cc5f1f5e08e00c548a0c57c7d32fc",
+   "station": {
+    "key": "S091D0806",
+    "site": 91,
+    "drive": 806
+   },
+   "waypoint": {
+    "RMC": "91_806",
+    "site": 91,
+    "drive": 806,
+    "sol": 1965,
+    "lon": 77.23186719,
+    "lat": 18.4371465,
+    "elev_geoid": -1927.68689,
+    "radius": -9999.0,
+    "easting": 4342180.283,
+    "northing": 1092856.282,
+    "roll": -11.08274589,
+    "pitch": -5.061298278,
+    "yaw": -102.8179924,
+    "tilt": 12.1706017,
+    "dist_total_m": 45105.717,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1962_marble_mountain_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T10:14:33Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T00:54:46",
+      "code": "t:d4385915763b7b5d"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T00:28:31",
+      "code": "t:8cdbcf1ff66daead"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T01:36:43",
+      "code": "t:00e99334f076bf16"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-14T23:57:22",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T00:26:45",
+      "code": "t:489c985682c61815"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   },
   {
    "id": "Sol1968_Z34",
@@ -54912,7 +57696,67 @@
     1018.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "26a2d3282d748f03e472442f27412b755faf1e66"
+   "hf_commit": "26a2d3282d748f03e472442f27412b755faf1e66",
+   "station": {
+    "key": "S091D0806",
+    "site": 91,
+    "drive": 806
+   },
+   "waypoint": {
+    "RMC": "91_806",
+    "site": 91,
+    "drive": 806,
+    "sol": 1965,
+    "lon": 77.23186719,
+    "lat": 18.4371465,
+    "elev_geoid": -1927.68689,
+    "radius": -9999.0,
+    "easting": 4342180.283,
+    "northing": 1092856.282,
+    "roll": -11.08274589,
+    "pitch": -5.061298278,
+    "yaw": -102.8179924,
+    "tilt": 12.1706017,
+    "dist_total_m": 45105.717,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1962_marble_mountain_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T12:44:41Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T02:08:07",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T03:23:21",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T03:23:52",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T04:20:34",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol2009",
@@ -56653,7 +59497,72 @@
     926.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "03c5275e622098089c124a2fb97675d293c39afe"
+   "hf_commit": "03c5275e622098089c124a2fb97675d293c39afe",
+   "station": {
+    "key": "S092D0000",
+    "site": 92,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "92_0",
+    "site": 92,
+    "drive": 0,
+    "sol": 2009,
+    "lon": 77.23287536,
+    "lat": 18.43559464,
+    "elev_geoid": -1937.453125,
+    "radius": -9999.0,
+    "easting": 4342236.965,
+    "northing": 1092764.296,
+    "roll": 8.94687255,
+    "pitch": 3.563454016,
+    "yaw": 93.21437784,
+    "tilt": 9.625036577,
+    "dist_total_m": 45223.649,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1948_hippo_pools_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-14T15:41:52Z",
+    "published": "2026-12-14",
+    "rpp_version": "1.1.4.dev14",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T07:22:13",
+      "code": "b9f0daed99262925"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T07:17:18",
+      "code": "b9f0daed99262925"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T07:36:02",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T07:03:36",
+      "code": "b9f0daed99262925"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev14",
+      "finished": "2026-12-14T07:16:51",
+      "code": "b9f0daed99262925"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev14"
+    ]
+   }
   },
   {
    "id": "Sol2022",
@@ -57674,7 +60583,72 @@
     926.2
    ],
    "hosted": "huggingface",
-   "hf_commit": "6cd58ed2214aa6fba6cf33d1c1bd90799bdc28fc"
+   "hf_commit": "6cd58ed2214aa6fba6cf33d1c1bd90799bdc28fc",
+   "station": {
+    "key": "S093D0000",
+    "site": 93,
+    "drive": 0
+   },
+   "waypoint": {
+    "RMC": "93_0",
+    "site": 93,
+    "drive": 0,
+    "sol": 2022,
+    "lon": 77.23322287,
+    "lat": 18.43559434,
+    "elev_geoid": -1936.366943,
+    "radius": -9999.0,
+    "easting": 4342256.503,
+    "northing": 1092764.278,
+    "roll": 5.58323465,
+    "pitch": 4.693770891,
+    "yaw": 93.9657952,
+    "tilt": 7.289319877,
+    "dist_total_m": 45245.71,
+    "final": "y",
+    "Note": "End-of-drive localization",
+    "match": "exact"
+   },
+   "block": {
+    "name": "mars2020_sol_1948_hippo_pools_zcam",
+    "dense_workspace": "dense_block_FN",
+    "terrain_from": "block"
+   },
+   "products": {
+    "rendered_utc": "2026-12-15T11:49:05Z",
+    "published": "2026-12-15",
+    "rpp_version": "1.1.4.dev23",
+    "steps": {
+     "depthmaps": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:24:15",
+      "code": "t:a8b0f077c7ffb3da"
+     },
+     "mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:17:12",
+      "code": "t:6f8efce5f49a9393"
+     },
+     "ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:41:15",
+      "code": "t:668a144191888302"
+     },
+     "with_rover/mesh": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T02:57:31",
+      "code": "t:e7f623bf4c5d747f"
+     },
+     "with_rover/ods": {
+      "rpp_version": "1.1.4.dev23",
+      "finished": "2026-12-15T03:16:38",
+      "code": "t:7b9bfddb99dccb3c"
+     }
+    },
+    "rpp_versions_of_steps": [
+     "1.1.4.dev23"
+    ]
+   }
   }
  ],
  "traverse": {
