@@ -916,14 +916,14 @@ async function loadSurface(rs, opt) {                            // -> {made: [m
           texs = [nt];
           mat = new THREE.ShaderMaterial({ vertexShader: MESH_VERT, fragmentShader: MESH_FRAG, side: THREE.DoubleSide,
             uniforms: { map: { value: nt }, fade: { value: fade }, gain: { value: new THREE.Vector3(1, 1, 1) } },
-            transparent: terrain && !!rs.fade_m, depthTest: !horizon, depthWrite: !horizon });
+            transparent: terrain && !!rs.fade_m, depthTest: !(horizon && !rs.one_surface), depthWrite: !(horizon && !rs.one_surface) });
         } else {
           if (!opt.distance) g.computeVertexNormals();               // 1.1.0: the vertex normals of the normal map
           const skyT = horizon ? skylineTexture(rs) : null;          // z114: the sky white above the skyline
           if (skyT) texs.push(skyT);
           mat = new THREE.ShaderMaterial({ vertexShader: opt.distance ? DIST_VERT : NORMAL_VERT, fragmentShader: opt.distance ? DIST_FRAG : NORMAL_FRAG, side: THREE.DoubleSide,
             uniforms: { fade: { value: fade }, skyT: { value: skyT }, skyOn: { value: skyT ? 1.0 : 0.0 } },
-            transparent: terrain && !!rs.fade_m, depthTest: !horizon, depthWrite: !horizon });
+            transparent: terrain && !!rs.fade_m, depthTest: !(horizon && !rs.one_surface), depthWrite: !(horizon && !rs.one_surface) });
         }
         const m = new THREE.Mesh(g, mat);
         m.userData.textures = texs; m.userData.kind = kind;
@@ -1010,7 +1010,7 @@ async function loadSurface(rs, opt) {                            // -> {made: [m
           if (terrain && rs.fade_m) { fade.set(rs.fade_m[0], rs.fade_m[1]); fadeU = fade; }
           mat = new THREE.ShaderMaterial({ vertexShader: MESH_VERT, fragmentShader: MESH_FRAG, side: THREE.DoubleSide,
             uniforms: { map: { value: t }, fade: { value: fade }, gain: GAIN }, transparent: terrain && !!rs.fade_m,
-            depthTest: !horizon, depthWrite: !horizon });         // the horizon's rings are stored far to near: drawn in order
+            depthTest: !(horizon && !rs.one_surface), depthWrite: !(horizon && !rs.one_surface) });         // the horizon's rings are stored far to near: drawn in order
         } else mat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, map: t });
       }
       const m = new THREE.Mesh(g, mat);
@@ -1090,7 +1090,7 @@ const VIEWER_NAME = 'Rover Photogrammetry Viewer (RPV)';
 // 0.99.36 (Christian, 19 Nov 2026: "please put the rpp-rpv viewer version number on the lower left above the site name,
 // images size, and version on which the site was rendered"): the page's own version (the RPP release that wrote it;
 // tests/test_station_mesh.py keeps it equal to rpp.__version__), above the station's line
-const RPV_VERSION = '1.1.5.dev24';
+const RPV_VERSION = '1.2.1.dev8';
 // 1.0.6, 22 Nov: the page's own date, shown beside the version - a viewer fix between versions changes only this, so
 // a phone or headset shows whether it has the newest page (a tab left open keeps the page it loaded)
 const RPV_PAGE = '16 Dec 09:25';
@@ -1427,7 +1427,11 @@ let mode = 'stereo';
 // chooses another (the menu, V, B, a link).  A station opens in it where it has it (pick falls back to the local 3D,
 // then stereo); the welcome view, a panorama, does not change it
 let want = 'full';
-const modeKeys = m => m === 'stereo' ? (roverOn ? ['rover', 'rover3d'] : ['masked']) : MODE_KEYS[m] || [];
+// 1.2.1 (22 Dec 2026): a Mastcam-Z station whose rover has a Navcam station's colors (rover_from) shows that rover in
+// Stereo; its own with-rover panorama, which came first, has a flat gray one
+const modeKeys = (m, p) => m === 'stereo'
+  ? (roverOn ? (p && p.rover_from ? ['rover3d', 'rover'] : ['rover', 'rover3d']) : ['masked'])
+  : MODE_KEYS[m] || [];
 function modesOf(p) {                            // the terrain modes this station has
   const ks = variants(p).map(q => q.key);
   return TERRAIN_MODES.filter(([m]) => m === 'stereo' ? ks.some(k => MODE_OF[k] === 'stereo') : MODE_KEYS[m].some(k => ks.includes(k)));
@@ -1439,7 +1443,7 @@ const leaveName = () => (panos[cur.s] || {}).welcome ? 'standard' : viewName();
 function pick(p, m, wname) {                     // cur.v and cur.w for terrain mode m and roverOn; the view kept by its name
   const vs = variants(p);
   let j = -1;
-  for (const k of modeKeys(m)) { j = vs.findIndex(q => q.key === k); if (j >= 0) break; }
+  for (const k of modeKeys(m, p)) { j = vs.findIndex(q => q.key === k); if (j >= 0) break; }
   if (j < 0 && MODE_FALLBACK[m]) return pick(p, MODE_FALLBACK[m], wname);
   if (j < 0) j = vs.findIndex(q => MODE_OF[q.key] === 'stereo');
   cur.v = Math.max(j, 0);
