@@ -202,7 +202,9 @@ const renderer = new THREE.WebGLRenderer({ antialias: true });   // 0.98.14: the
 // 12 Dec 2026 (Christian: "use the high quality compressed texture form"): UASTC in the headset (close to the JPEG;
 // an 8192 px texture is about 90 MB on the GPU as ASTC 4x4, against 45 MB as ETC1S), the ETC1S copy where a station has
 // no UASTC one, then the JPEG.  ?ktx2=etc1s goes back.
-const KTX2_HEADSET_DEFAULT = 'uastc';
+// 26 Dec 2026 (Christian: "Use jpeg textures instead of the compressed textures by default"): the JPEGs on every device,
+// the headset too.  The compressed copies only when asked for: ?ktx2=uastc (or etc1s).
+const KTX2_HEADSET_DEFAULT = null;
 const KTX2_MODE = (() => {
   let m = null;
   try { m = new URLSearchParams(location.search).get('ktx2'); } catch (e) { m = null; }
@@ -1090,7 +1092,7 @@ const VIEWER_NAME = 'Rover Photogrammetry Viewer (RPV)';
 // 0.99.36 (Christian, 19 Nov 2026: "please put the rpp-rpv viewer version number on the lower left above the site name,
 // images size, and version on which the site was rendered"): the page's own version (the RPP release that wrote it;
 // tests/test_station_mesh.py keeps it equal to rpp.__version__), above the station's line
-const RPV_VERSION = '1.2.1.dev14';
+const RPV_VERSION = '1.2.1.dev18';
 // 1.0.6, 22 Nov: the page's own date, shown beside the version - a viewer fix between versions changes only this, so
 // a phone or headset shows whether it has the newest page (a tab left open keeps the page it loaded)
 const RPV_PAGE = '16 Dec 09:25';
