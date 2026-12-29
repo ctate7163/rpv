@@ -1,0 +1,12 @@
+{
+ "title": "Stations to review (not public)",
+ "panos": [],
+ "look": [
+  {
+   "id": "Sol0369_Z34",
+   "why": "skyline: pass (look at az 99 to 122 (as bright as the sky in the frames)); land: pass; one line: pass; unseen ground: pass; outline: pass; two eyes: pass",
+   "since": "2026-12-28T17:22:41",
+   "made": "2026-12-18T11:51:08"
+  }
+ ]
+}
